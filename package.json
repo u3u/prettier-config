@@ -103,7 +103,7 @@
     "execa": "^10.2.1",
     "fix-tsup-cjs": "^1.2.0",
     "globby": "^16.2.4",
-    "lint-staged": "^17.6.2",
+    "lint-staged": "^17.6.3",
     "prettier": "^3.10.1",
     "simple-git-hooks": "^2.14.0",
     "tsup": "^8.5.1",
